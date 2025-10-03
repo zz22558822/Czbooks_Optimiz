@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "小說狂人 頁面優化",
+    "version": "1.2.1",
+    "description": "自動隱藏側邊欄，內容置中並增加自訂寬度控制項",
+    "icons": {
+        "16": "images/icon16.png",
+        "48": "images/icon48.png",
+        "128": "images/icon128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://czbooks.net/n/*"],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ],
+    "permissions": [
+        "storage"
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "Czbooks_Optimiz_chekvip@protonmail.com"
+        }
+    }
+}
